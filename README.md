@@ -1,5 +1,18 @@
 # freeCodeCamp Timestamp Microservice project
 
+## Archived — No Longer Maintained
+
+This fork is no longer actively maintained and is preserved for historical reference.
+
+The code may no longer be compatible with current APIs or dependencies.
+
+This archive status applies only to this fork, not to the original upstream repository.
+
+Original upstream repository: [https://github.com/freeCodeCamp/boilerplate-project-timestamp](https://github.com/freeCodeCamp/boilerplate-project-timestamp)
+
+---
+
+
 Build a full stack JavaScript app that is functionally similar to this: https://timestamp-microservice.freecodecamp.rocks. Working on this project will involve you writing your code using one of the following methods:
 
 Use a site builder of your choice to complete the project. Be sure to incorporate all the files from our GitHub repo.
