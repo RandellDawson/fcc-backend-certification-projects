@@ -1,5 +1,18 @@
 # Exercise Tracker
 
+## Archived — No Longer Maintained
+
+This fork is no longer actively maintained and is preserved for historical reference.
+
+The code may no longer be compatible with current APIs or dependencies.
+
+This archive status applies only to this fork, not to the original upstream repository.
+
+Original upstream repository: [https://github.com/freeCodeCamp/boilerplate-project-exercisetracker](https://github.com/freeCodeCamp/boilerplate-project-exercisetracker)
+
+---
+
+
 Build a full stack JavaScript app that is functionally similar to this: https://exercise-tracker.freecodecamp.rocks. 
 
 Use a site builder of your choice to complete the project. Be sure to incorporate all the files from our GitHub repo.
